@@ -1,0 +1,1 @@
+Placeholder icon - replace with actual PNGs in android/app/src/main/res/

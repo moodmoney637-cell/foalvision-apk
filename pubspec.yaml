@@ -1,0 +1,28 @@
+name: foalvision
+description: FoalVision - On-device foal analysis (prototype)
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=2.18.0 <3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  image_picker: ^0.8.7+4
+  path_provider: ^2.0.11
+  tflite_flutter: ^0.10.0
+  tflite_flutter_helper: ^0.4.0
+  flutter_secure_storage: ^8.0.0
+  encrypt: ^5.0.1
+  permission_handler: ^10.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/models/
